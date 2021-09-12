@@ -5,10 +5,10 @@ While a new protocol is desirable and being compatible with Hermes skills (Snips
 Also a message can be Input (if sent to the skill) or Output (if sent from the skill):
 
 [TTS](https://rhasspy.readthedocs.io/en/latest/reference/#text-to-speech):
-* `hermes/tts/say` (Output) [To be done]: Speak a phrase
+* `hermes/tts/say` (Output) *[In progress]*: Speak a phrase
 
 [NLU](https://rhasspy.readthedocs.io/en/latest/reference/#natural-language-understanding):
-* `hermes/intent/<intentName>` (Input) [To be done]: Will be called when a registered intent is called by the user
+* `hermes/intent/<intentName>` (Input) *[To be done]*: Will be called when a registered intent is called by the user
 
 
 It is very restricted now, but will be expanded as more skills are supported through this interface.
